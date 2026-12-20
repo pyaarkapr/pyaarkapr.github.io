@@ -353,7 +353,8 @@ body.side-bride .fam.bride { order: 1; } body.side-bride .fam.groom { order: 3; 
 .shlok-line { margin: 0; font-family: var(--deva); font-size: .95rem; line-height: 1.7; color: var(--maroon); text-align: center; text-wrap: balance; }
 .cover .shlok-line { margin-top: -.3rem; }
 
-.elders-note { margin: -.7rem 0 0; font-size: .85rem; font-style: italic; color: #7a6450; }
+.elders-note { margin: 0; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: #7a6450; }
+.elders-note + .elders { margin-top: -.6rem; }
 
 /* dots */
 .dots { position: fixed; right: calc(env(safe-area-inset-right, 0px) + 14px); top: 50%; transform: translateY(-50%); z-index: 20; display: grid; gap: .7rem; }
@@ -453,8 +454,10 @@ body.side-bride .fam.bride { order: 1; } body.side-bride .fam.groom { order: 3; 
     <div class="deva">शुभ विवाह</div>
     <div class="eyebrow" data-family="hide">With the blessings of our elders</div>
     <div class="eyebrow" data-family="only">With the blessings of the bride's grandparents</div>
+    <p class="elders-note" data-family="only">Paternal grandparents</p>
     <p class="elders" data-family="only">Late Smt. Dropadi Devi &amp; Late Shri M.L. Chaudhary</p>
-    <p class="elders-note" data-family="only">Grandparents of Priyanshi</p>
+    <p class="elders-note" data-family="only">Maternal grandparents</p>
+    <p class="elders" data-family="only">Smt. Gayatri Devi &amp; Shri B.S. Rawat</p>
     <p class="lede">We joyfully invite you and your family to celebrate the wedding of</p>
     <div class="families">
       <div class="fam groom">
@@ -656,11 +659,15 @@ body.side-bride .fam.bride { order: 1; } body.side-bride .fam.groom { order: 3; 
   <div class="inner">
     <div class="eyebrow">Bride's family</div>
     <h2 style="color:var(--maroon)">For any help</h2>
-    <div class="venue-grid one">
+    <div class="venue-grid">
       <div class="venue">
         <span class="when">Please call</span>
         <div class="person"><span class="vn">B.S. Chaudhary</span><a class="phone" href="tel:+919818207059">+91 98182 07059</a></div>
         <div class="person"><span class="vn">Mohit Chaudhary</span><a class="phone" href="tel:+917738695938">+91 77386 95938</a></div>
+      </div>
+      <div class="venue">
+        <span class="when">Bride's address</span>
+        <p class="what addr-text">House No. 113, First Floor,<br>Sector-2C, Vasundhara,<br>Ghaziabad - 201012</p>
       </div>
     </div>
   </div>
